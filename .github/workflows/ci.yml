@@ -21,7 +21,7 @@ concurrency:
 env:
   # the base release the app is built and tested against (raise it with min_version in
   # application.yaml when the app needs a newer base)
-  BASE_VERSION: v0.1.233
+  BASE_VERSION: v0.1.234
 
 jobs:
   build:

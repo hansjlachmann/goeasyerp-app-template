@@ -1,0 +1,13 @@
+# The app's reports: caption, request page options, texts
+reports:
+  "50200":
+    caption: "Opdater loyalitetsniveauer"
+    options:
+      reset_points: "Nulstil point"
+    texts:
+      CHANGED: "%1 kunder ændret."
+  "50201":
+    caption: "Loyalitetsliste"
+    texts:
+      TITLE: "Loyalitetsliste"
+      NO_TIER: "Uden niveau"

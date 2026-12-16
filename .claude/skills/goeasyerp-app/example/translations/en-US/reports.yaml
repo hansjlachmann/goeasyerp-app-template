@@ -1,0 +1,13 @@
+# The app's reports: caption, request page options, texts
+reports:
+  "50200":
+    caption: "Update Loyalty Tiers"
+    options:
+      reset_points: "Reset Points"
+    texts:
+      CHANGED: "%1 customers changed."
+  "50201":
+    caption: "Loyalty List"
+    texts:
+      TITLE: "Loyalty List"
+      NO_TIER: "No tier"
