@@ -21,7 +21,7 @@ concurrency:
 env:
   # the base release the app is built and tested against (raise it with min_version in
   # application.yaml when the app needs a newer base)
-  BASE_VERSION: v0.1.234
+  BASE_VERSION: v0.1.242
 
 jobs:
   build:
@@ -85,6 +85,10 @@ jobs:
       - name: Generate the table code
         working-directory: base
         run: go generate ./backend/generated/tables > generate.log 2>&1 || { cat generate.log; exit 1; }
+
+      - name: Type-check the app's code against the app API
+        working-directory: base
+        run: go run ./cmd/app-audit -typecheck ../app
 
       - name: Build
         working-directory: base
